@@ -1,12 +1,9 @@
 # Visual Studio
 .vs/
-**/.vs/
 
 # .NET
 bin/
 obj/
-**/bin/
-**/obj/
 
 # Angular
 node_modules/
@@ -18,6 +15,6 @@ dist/
 # Logs
 *.log
 
-# OS files
+# OS
 Thumbs.db
 .DS_Store
